@@ -535,6 +535,7 @@
     "播客": "Podcast",
     "Rockstar Games": "Rockstar Games",
     "Newswire": "Newswire",
+    "People's Archive of Rural India": "People's Archive of Rural India",
     "Library": "Library",
     "Seeking Alpha": "Seeking Alpha",
     "Summary": "Summary",
@@ -2487,6 +2488,7 @@
     "教学信息": "Academic Information",
     "科研动态": "Scientific Research Dynamics",
     "党建活动": "Party-Building Activities",
+    "Top Stories": "Top Stories",
     "Hebei Museum": "Hebei Museum",
     "河北网络广播电视台": "Hebei Internet Radio and Television (HIRTV)",
     "农博士在行动": "Dr. Farmer in Action",
@@ -4489,6 +4491,7 @@
     "Blind": "Blind",
     "Popular and channel posts": "Popular and Channel Posts",
     "TechCrunch": "TechCrunch",
+    "Homepage Sections": "Homepage Sections",
     "TechPowerUp": "TechPowerUp",
     "Latest Content": "Latest Content",
     "Reviews": "Reviews",
@@ -5830,7 +5833,6 @@
     "Reddit": "Reddit",
     "当前页面": "Current page",
     "CNN": "CNN",
-    "Top Stories": "Top Stories",
     "优惠精选": "Special Offers",
     "海淘专区": "Amoy Zone",
     "社区文章": "Community Articles",
@@ -5847,6 +5849,8 @@
     "用户时间线 (Nitter)": "User Timeline (Nitter)",
     "用户时间线 & 回复 (Nitter)": "User Timeline & reply (Nitter)",
     "媒体 (Nitter)": "Media (Nitter)",
-    "People's Archive of Rural India": "People's Archive of Rural India",
-    "Homepage Sections": "Homepage Sections"
+    "Stack Overflow Blog": "Stack Overflow Blog",
+    "The Overflow Newsletter": "The Overflow Newsletter",
+    "Ai2": "Ai2",
+    "hckr news": "hckr news"
 }
