@@ -376,6 +376,8 @@
     "Temporary Exhibitions": "Temporary Exhibitions",
     "Snow Peak": "Snow Peak",
     "New Arrivals(USA)": "New Arrivals(USA)",
+    "Stack Overflow Blog": "Stack Overflow Blog",
+    "The Overflow Newsletter": "The Overflow Newsletter",
     "广东天气": "Weather in Guangdong",
     "广东省内城市预警信号": "Warning signals for cities in Guangdong Province",
     "突发性天气提示": "Sudden Weather Tips",
@@ -1237,6 +1239,7 @@
     "阿里云": "Ali cloud",
     "数据库内核月报": "Database Kernel Monthly Report",
     "开发者社区 - 主题": "Developer Community - Topics",
+    "Ai2": "Ai2",
     "艾莱资讯": "Elle Information",
     "世界轨道交通资讯网": "World Rail Information Network",
     "Alpine Linux": "Alpine Linux",
@@ -2488,6 +2491,7 @@
     "教学信息": "Academic Information",
     "科研动态": "Scientific Research Dynamics",
     "党建活动": "Party-Building Activities",
+    "hckr news": "hckr news",
     "Top Stories": "Top Stories",
     "Hebei Museum": "Hebei Museum",
     "河北网络广播电视台": "Hebei Internet Radio and Television (HIRTV)",
@@ -5848,9 +5852,5 @@
     "Twitter": "Twitter",
     "用户时间线 (Nitter)": "User Timeline (Nitter)",
     "用户时间线 & 回复 (Nitter)": "User Timeline & reply (Nitter)",
-    "媒体 (Nitter)": "Media (Nitter)",
-    "Stack Overflow Blog": "Stack Overflow Blog",
-    "The Overflow Newsletter": "The Overflow Newsletter",
-    "Ai2": "Ai2",
-    "hckr news": "hckr news"
+    "媒体 (Nitter)": "Media (Nitter)"
 }
