@@ -535,6 +535,7 @@
     "播客": "Podcast",
     "Rockstar Games": "Rockstar Games",
     "Newswire": "Newswire",
+    "Library": "Library",
     "Seeking Alpha": "Seeking Alpha",
     "Summary": "Summary",
     "上海东方艺术中心": "Shanghai Oriental Art Center",
@@ -5549,7 +5550,6 @@
     "School of Design": "School of Design",
     "Graduate Institute": "Graduate Institute",
     "Official Information": "Official Information",
-    "Library": "Library",
     "Shuangxing Information": "Shuangxing Information",
     "Cookbook": "Cookbook",
     "Developers Blog": "Developers Blog",
@@ -5846,5 +5846,7 @@
     "Twitter": "Twitter",
     "用户时间线 (Nitter)": "User Timeline (Nitter)",
     "用户时间线 & 回复 (Nitter)": "User Timeline & reply (Nitter)",
-    "媒体 (Nitter)": "Media (Nitter)"
+    "媒体 (Nitter)": "Media (Nitter)",
+    "People's Archive of Rural India": "People's Archive of Rural India",
+    "Homepage Sections": "Homepage Sections"
 }
