@@ -1474,8 +1474,6 @@
     "基金项目管理平台": "Fund Project Management Platform",
     "Beijing Jiaotong University": "Beijing Jiaotong University",
     "研究生院": "Graduate School",
-    "北极星电力网": "Polaris Power Network",
-    "环保要闻": "Environmental News",
     "Blizzard": "Blizzard (name)",
     "暴雪游戏国服新闻": "Blizzard Games National Service News",
     "Blockworks": "Blockworks",
@@ -4507,6 +4505,7 @@
     "Temposmart": "Temposmart",
     "Tenant Shop Network": "Tenant Shop Network",
     "腾讯": "Tencent (name)",
+    "Hunyuan Research": "Hunyuan Research",
     "开发者社区专栏": "Developer Community Column",
     "电玩巴士 TGBUS": "Video Game Bus TGBUS",
     "River.to (江河日下)": "River.to (River to River)",
@@ -4924,6 +4923,8 @@
     "Sport": "Sport",
     "Topics - 中文": "Topics - Chinese",
     "新京报": "Beijing news (newspaper)",
+    "北极星电力网": "Polaris Power Network",
+    "环保要闻": "Environmental News",
     "Bloomberg": "Bloomberg",
     "Authors": "Authors",
     "BADAN METEOROLOGI, KLIMATOLOGI, DAN GEOFISIKA(Indonesian)": "BADAN METEOROLOGI, KLIMATOLOGI, DAN GEOFISIKA (Indonesian)",
@@ -5856,6 +5857,5 @@
     "Twitter": "Twitter",
     "用户时间线 (Nitter)": "User Timeline (Nitter)",
     "用户时间线 & 回复 (Nitter)": "User Timeline & reply (Nitter)",
-    "媒体 (Nitter)": "Media (Nitter)",
-    "Hunyuan Research": "Hunyuan Research"
+    "媒体 (Nitter)": "Media (Nitter)"
 }
