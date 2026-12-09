@@ -302,6 +302,8 @@
     "最新收录": "Latest Collections",
     "アニメ新番組": "Anime New Group",
     "當季新番": "Current Season",
+    "battle.training": "battle.training",
+    "Cups": "Cups",
     "爆料公社": "muckraking",
     "動態": "Dynamics",
     "Bitmovin": "Bitmovin",
@@ -5858,7 +5860,5 @@
     "Twitter": "Twitter",
     "用户时间线 (Nitter)": "User Timeline (Nitter)",
     "用户时间线 & 回复 (Nitter)": "User Timeline & reply (Nitter)",
-    "媒体 (Nitter)": "Media (Nitter)",
-    "battle.training": "battle.training",
-    "Cups": "Cups"
+    "媒体 (Nitter)": "Media (Nitter)"
 }
