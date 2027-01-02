@@ -4561,6 +4561,7 @@
     "Hotlinks": "Hotlinks",
     "Plurk News": "Plurk News",
     "Proceedings of The National Academy of Sciences": "Proceedings of The National Academy of Sciences",
+    "Podchaser": "Podchaser",
     "Podwise": "Podwise",
     "Collections": "Collections",
     "Episodes": "Episodes",
@@ -4672,6 +4673,7 @@
     "日本不動産研究所": "Japan Real Estate Research Institute",
     "公表資料・刊行物": "Publicly Available Information and Publications",
     "RemNote": "RemNote",
+    "Replaio": "Replaio",
     "ResearchGate": "ResearchGate",
     "ResetEra": "ResetEra",
     "Thread latest posts (text & images)": "Thread latest posts (text & images)",
@@ -4704,6 +4706,7 @@
     "Rust 语言中文社区": "Rust Language Community",
     "新闻/聚合": "News/Aggregation",
     "Ryo Lu": "Ryo Lu",
+    "Sage Journals": "Sage Journals",
     "櫻坂46": "Sakurazaka46",
     "国家市场监督管理总局缺陷产品管理中心": "Defective Products Management Center of the State Administration of Market Supervision and Administration",
     "新闻公告 - 中心新闻": "News & Announcements - Center News",
@@ -5833,8 +5836,5 @@
     "Twitter": "Twitter",
     "用户时间线 (Nitter)": "User Timeline (Nitter)",
     "用户时间线 & 回复 (Nitter)": "User Timeline & reply (Nitter)",
-    "媒体 (Nitter)": "Media (Nitter)",
-    "Podchaser": "Podchaser",
-    "Replaio": "Replaio",
-    "Sage Journals": "Sage Journals"
+    "媒体 (Nitter)": "Media (Nitter)"
 }
